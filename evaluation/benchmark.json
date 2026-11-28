@@ -1,0 +1,10 @@
+[
+  {
+    "question_id": "BM-001",
+    "question": "How many orders are in the dataset?",
+    "reference_logic": "COUNT rows in orders table",
+    "relevant_tables": ["orders"],
+    "difficulty": "easy",
+    "category": "basic"
+  }
+]

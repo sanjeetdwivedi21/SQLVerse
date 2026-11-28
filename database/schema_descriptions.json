@@ -1,0 +1,11 @@
+{
+ "customers":{"description":"Customer record identifiers and customer location. customer_unique_id identifies a customer across records.","columns":{"customer_id":"Customer record key","customer_unique_id":"Unique customer identifier","customer_zip_code_prefix":"Postal prefix","customer_city":"Customer city","customer_state":"State"}},
+ "orders":{"description":"One row per order with lifecycle status and timestamps.","columns":{"order_id":"Order key","customer_id":"Customer record key","order_status":"Lifecycle status","order_purchase_timestamp":"Purchase timestamp","order_approved_at":"Approval timestamp","order_delivered_carrier_date":"Carrier handoff timestamp","order_delivered_customer_date":"Delivery timestamp","order_estimated_delivery_date":"Estimated delivery"}},
+ "order_items":{"description":"Order line items; orders can have multiple rows.","columns":{"order_id":"Order key","order_item_id":"Line number","product_id":"Product key","seller_id":"Seller key","price":"Item price excluding freight","freight_value":"Freight value"}},
+ "products":{"description":"Product catalog data.","columns":{"product_id":"Product key","product_category_name":"Portuguese category","product_weight_g":"Weight in grams"}},
+ "sellers":{"description":"Seller identifiers and locations.","columns":{"seller_id":"Seller key","seller_zip_code_prefix":"Postal prefix","seller_city":"Seller city","seller_state":"Seller state"}},
+ "payments":{"description":"Payment rows; orders may have multiple payments.","columns":{"order_id":"Order key","payment_sequential":"Payment sequence","payment_type":"Payment method","payment_installments":"Installments","payment_value":"Payment amount; not necessarily item revenue"}},
+ "reviews":{"description":"Review records for orders.","columns":{"review_id":"Review key","order_id":"Order key","review_score":"Score 1-5","review_comment_message":"Review text"}},
+ "geolocation":{"description":"Postal-prefix location records; prefixes can repeat.","columns":{"geolocation_zip_code_prefix":"Postal prefix","geolocation_lat":"Latitude","geolocation_lng":"Longitude","geolocation_city":"City","geolocation_state":"State"}},
+ "product_category_translation":{"description":"Category-name English translations.","columns":{"product_category_name":"Portuguese category","product_category_name_english":"English category"}}
+}
