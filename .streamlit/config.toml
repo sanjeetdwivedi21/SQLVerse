@@ -1,9 +1,22 @@
+# SQLVerse — Streamlit theme
+# Drop this file at .streamlit/config.toml (project root).
+# Unified Light Enterprise BI palette: soft slate canvas, slate sidebar,
+# royal blue accent. Pairs with the custom CSS in app.py.
+
 [theme]
-base = "dark"
-primaryColor = "#14B8A6"
-backgroundColor = "#0B1120"
-secondaryBackgroundColor = "#111827"
-textColor = "#E5E7EB"
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+font = "sans serif"
 
 [server]
+runOnSave = true
 headless = true
+
+[browser]
+gatherUsageStats = false
+
+[ui]
+hideTopBar = true
